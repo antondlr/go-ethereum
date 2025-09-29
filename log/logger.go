@@ -66,15 +66,15 @@ func FromLegacyLevel(lvl int) slog.Level {
 func LevelAlignedString(l slog.Level) string {
 	switch l {
 	case LevelTrace:
-		return "TRACE"
+		return "TRACE "
 	case slog.LevelDebug:
-		return "DEBUG"
+		return "DEBUG "
 	case slog.LevelInfo:
 		return "INFO "
 	case slog.LevelWarn:
 		return "WARN "
 	case slog.LevelError:
-		return "ERROR"
+		return "ERROR "
 	case LevelCrit:
 		return "CRIT "
 	default:
